@@ -1,0 +1,19 @@
+{
+  "name": "observable-web-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A locally runnable example of structured logging, Prometheus metrics, and alerting.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@prometheus-io/client": "^0.16.1",
+    "express": "^5.1.0",
+    "pino": "^9.6.0"
+  }
+}

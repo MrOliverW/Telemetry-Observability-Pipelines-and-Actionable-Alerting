@@ -1,0 +1,12 @@
+route:
+  receiver: application-webhook
+  group_by: ["alertname"]
+  group_wait: 10s
+  group_interval: 1m
+  repeat_interval: 1h
+
+receivers:
+  - name: application-webhook
+    webhook_configs:
+      - url: http://app:3000/alerts
+        send_resolved: true
